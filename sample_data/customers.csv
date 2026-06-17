@@ -1,0 +1,4 @@
+phone,first_name,last_name,claim_id,status,docs_needed
+1234567890,John,Smith,CLM001,Approved,None
+2342342345,Sarah,Lee,CLM002,Pending,None
+3893893890,Mike,Brown,CLM003,Requires Documentation,Police report
